@@ -12199,5 +12199,404 @@
     "source": "\"Google UK\" - Google News",
     "published": "Wed, 03 Jun 2026 07:00:00 GMT",
     "collected": "2026-12-16T11:16:56.807821+00:00"
+  },
+  {
+    "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
+    "link": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+    "source": "Business | The Guardian",
+    "published": "Wed, 16 Dec 2026 11:51:23 GMT",
+    "collected": "2026-12-16T12:06:59.768777+00:00"
+  },
+  {
+    "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
+    "link": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
+    "source": "Business | The Guardian",
+    "published": "Wed, 16 Dec 2026 11:00:36 GMT",
+    "collected": "2026-12-16T12:06:59.768799+00:00"
+  },
+  {
+    "title": "Is Christmas more expensive this year?",
+    "link": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "Wed, 16 Dec 2026 11:50:47 GMT",
+    "collected": "2026-12-16T12:06:59.987075+00:00"
+  },
+  {
+    "title": "The Range, Wilko and Homebase customers' details exposed in cyber attack",
+    "link": "https://news.sky.com/story/the-range-wilko-and-homebase-customers-details-exposed-in-cyber-attack-13624406",
+    "source": "Business News - Markets reports and financial news from Sky",
+    "published": "Wed, 16 Dec 2026 10:32:00 +0000",
+    "collected": "2026-12-16T12:07:00.185523+00:00"
+  },
+  {
+    "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+    "link": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+    "source": "Technology | The Guardian",
+    "published": "Mon, 14 Dec 2026 07:41:12 GMT",
+    "collected": "2026-12-16T12:07:01.388649+00:00"
+  },
+  {
+    "title": "UK regulator sets TV-style content rules for Netflix, Disney+ and other streamers - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWhNNldVd1ZrMFN4b2NJOGZWczE2TS1qYjhBSnNXOTNTcGVWOG45aXRwWUltNUdZbFRaREVhcUZCbnYwa1JyX1RVRFNkZlpMQ2djVk5xN2JtdlBQbmd4MHByakJSd3lkeU55cVhRSXVNMnhOSVlZT2N2cmtkUHlfZmNOc0FYUFNqcGc1dWRSelBiTTgwNnFKRnZ5Q0Z5WEl5alFoMjFuMG5CSTNQNlI2WW5yX2k5Z0xUZjI4QTlEX2liTUNPVk1wZ2FR?oc=5",
+    "source": "\"site:reuters.com UK\" - Google News",
+    "published": "Wed, 16 Dec 2026 11:20:02 GMT",
+    "collected": "2026-12-16T12:07:03.095807+00:00"
+  },
+  {
+    "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+    "source": "\"site:reuters.com UK\" - Google News",
+    "published": "Wed, 16 Dec 2026 08:12:46 GMT",
+    "collected": "2026-12-16T12:07:03.095842+00:00"
+  },
+  {
+    "title": "STMicro to buy Almae laser chip technology capacity - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRnpQbU9CNmxHc1VqUGRjYUc4VUhyY21zdUpVTHdndWZTRm9NSWQtV0xrQjhyMnFPZ3lLMVhQdTlvSHdZVk9MblYwbFdCUzdZdXRCZF9PYTlQZUtkamx3aEcxWmwwRlpER0tLTWstVXZ4eFdQbzIwV1pveXN5N2p5bE55VHp3UUhOQWdsdl8xR3RKOXJaeURkd25mSQ?oc=5",
+    "source": "\"site:reuters.com UK\" - Google News",
+    "published": "Wed, 16 Dec 2026 07:10:38 GMT",
+    "collected": "2026-12-16T12:07:03.095848+00:00"
+  },
+  {
+    "title": "Lavrov says other buyers found for shipped Russian diesel - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQnlTaEFmRjdQbllheExKaWRaNWxjb1NqYWFsZkhYOWthOUpTYWhLVlNuU0ZwaU1OZjhXcF9BX1pOWk9BMGtYcUpKTVgzNF81WmxqLXhhTEtDRlJscWJtRm9Cc0JMNWxpakg3dHdPLThGLVhHRDVsdnVCSDlFelczcHdWOFhxdVc5NzBpNWpWV1VvT2VSSmExOTBiam93dW9JZ3F2YjRlRDc?oc=5",
+    "source": "\"site:reuters.com UK\" - Google News",
+    "published": "Wed, 16 Dec 2026 00:54:04 GMT",
+    "collected": "2026-12-16T12:07:03.095853+00:00"
+  },
+  {
+    "title": "Apollo's Athene reveals data breach as AI-fuelled hacks surge - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFhlUWxoTFlpUnFDaHBVT3Z5TkQ0QVEzOHZyX2o0bEJyZXpoQlJjYmQyME1ZVC0xWUFjX256XzlSOUNOTlRVb2RpeGd0bmxGOVFaSEg1UEtFN2ZDQjBFWkJMd0VQYVFkM3FzYUk5aF9Db0JWNHdGM0JxRGRlZFZHMkxoSkdLbEFUbkFnSDE3RVM2ckUzbmJhLUYzeWh5MWV4WDBGZjU0Yw?oc=5",
+    "source": "\"site:reuters.com UK\" - Google News",
+    "published": "Mon, 14 Dec 2026 21:03:56 GMT",
+    "collected": "2026-12-16T12:07:03.095856+00:00"
+  },
+  {
+    "title": "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHQxZHp4clVaQ0pfRng0MkhqRkdRSnc1aHFlbm5jRURneG9KQy1JN0VobUM4Sm9WaFN3dFBpZGdPZ0xrSzNlVHBHY0tVRDg0cldPMVpuTEo5VE54bzV4RjBseE5KelVMZ1lzdFhPQWlPcTV5QmQ2cklBMDJvdW5sUmlhX08xU25tTTNXak8yVDNTYVBOSXBuZDY3YlROdE04Nld6ZFhndmZxM0JLWVN5UzZTUlpWVDREMzg0TzFWVGtOUWpvLU9Z?oc=5",
+    "source": "\"site:reuters.com UK\" - Google News",
+    "published": "Tue, 15 Dec 2026 19:23:49 GMT",
+    "collected": "2026-12-16T12:07:03.095859+00:00"
+  },
+  {
+    "title": "Pope Leo urges global action to avert AI warfare spiral - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2tCMkJQS05LdFB2dHZhRkVzR3Z4cWFsQjRHZk42WGpCVl9zS3JWeEg4dWloSzVYVm9UWlFZWmJYQmNGdDlaYWU0ekV1Ny1tZU9wVnByOGthMm9YSzQtRjY2ZnB0RFpxMU92SW1jS2pIVERsWGlFSnpKdmZmZDlQa3FxQ0htX3p1UDdhUEV5ZU5pdnpkMFp0X3Jn?oc=5",
+    "source": "\"site:reuters.com UK\" - Google News",
+    "published": "Tue, 15 Dec 2026 12:35:18 GMT",
+    "collected": "2026-12-16T12:07:03.095862+00:00"
+  },
+  {
+    "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5",
+    "source": "\"site:reuters.com UK\" - Google News",
+    "published": "Wed, 16 Dec 2026 07:26:36 GMT",
+    "collected": "2026-12-16T12:07:03.095866+00:00"
+  },
+  {
+    "title": "Egypt awards 26 mineral exploration blocks, including 17 for gold - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWdzVW52T01oOTlZMEhVYXViUk1LMllNS2Q5RDBVQ1o0VjRuYmFZUXQ1cnNnLTNjcFRLODdvaGVDZXlmSmw0MWNqcm9hbmVlOW91UmhlUmN5a21uZXNqdlhSRU1jOTVUeVd0Yk9tdEp0b1JGaGppN0Z4eTFTUjJyaG5keFNUWTFXZXhsck9GOGhJTzhlcTVDMi1LclRieFpLNTNtek1KNmRkRjlPVXc?oc=5",
+    "source": "\"site:reuters.com UK\" - Google News",
+    "published": "Tue, 15 Dec 2026 18:12:10 GMT",
+    "collected": "2026-12-16T12:07:03.095869+00:00"
+  },
+  {
+    "title": "LNG tanker hit in Strait of Hormuz, Iran says two tankers struck naval mines - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWl1N0M2VkUxQVdnNVY0cWt2bjZXUjRXTDhwM25FTmRaaWVWQmVaTHNTdWpzQjdMM0ZnRTdfYVg4SlgtZ3ZmdHMxRVltQm03dGlNdEtqLVRwdF83V0hpbklXZ2NGYnU0NGtWdDhUcmFPMVNSOFhuTkozbWtPR3Noc1k4c2hlclZxWkVsZFBYX1h5WmRrdTdnejB5RlN0QkNCVUl6ZFpKdFcxbm1KX1FvUjY0WFljcFU4ZVYxcEJqcXI?oc=5",
+    "source": "\"site:reuters.com UK\" - Google News",
+    "published": "Tue, 15 Dec 2026 13:41:30 GMT",
+    "collected": "2026-12-16T12:07:03.095872+00:00"
+  },
+  {
+    "title": "TiC Solutions Reaffirms Full-Year 2026 Guidance and Provides Preliminary 2027 Outlook – Company Announcement - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkhMa0U0eHdsY2JpYWo3dFJxMElyMWMxcS04WEExYUd0ajlHeFh0V3JnS0hDMk5XM1plUGgzUHFsa2JXS0VJQTBYZDdlcWNsNG14SS1Ma3R2eXB4clBzTThES3EwOTN4TUlrRmxrOGxVLU5NOXpNdGkyTjdhbGtVbDZuSkhQeXZXdGhnS1RxOEVtc0RZZEJlMUc1bDFmTzBob1pmdXFR?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+    "collected": "2026-12-16T12:07:04.311648+00:00"
+  },
+  {
+    "title": "VinFast Canada Presents Holiday Donation to Food Banks Canada, Delivering 100,000 Meals to Support Canadian Families This Season – Company Announcement - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0plWGN2STh3bExFLUliVmh6OUZZeDNlcTJDem42ajAyNXJTdktqN2ZtVy1EZnpEeUtqd1pCQXVWcVhKcDNCRGNtTEdob1ZBdk9mLUJPNGg1UG5iVTcyUElzNDBfTG9hMG84NTJYLXNaZ2RLSHRNTUhwLW41dk9rbUhlX21ibkFPcWRGRGNEaEVGMi1NSXlFdC01N2RraEhpQ19jRC1B?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 11:15:00 GMT",
+    "collected": "2026-12-16T12:07:04.311673+00:00"
+  },
+  {
+    "title": "Sdiptech acquires Italian water treatment specialist Idrobios – Company Announcement - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0xLZWswaThzU0NWOWhjeVJMRnRHUjNyTWNXWDI2YTBLSERNV201UUpFZ3ptTXNzMVBLdjZmbGtCZnFJMUtQcjBQM1U0XzlsdHV1MjFqV3NDZ0MzZVpZRmxXSDQzdUhLN0RONmhMWmdlc0JxQnlKOGN4TWs4U01CdVJwRzNiSU44dENDdzNVeXB1RXQyM3pYS0lVeDZsSmFBSXBNT0NOT21XV29XdDlhakR2WmhQRGpDQWlB?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+    "collected": "2026-12-16T12:07:04.311677+00:00"
+  },
+  {
+    "title": "Eaton advances flexible power infrastructure with the launch of the industry's first UL-certified medium-voltage solid-state transformer – Company Announcement - FT.com - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY3NNdW9KMlo3cE8xYmJMUmhlX3h4VTZaS3o4UGhTelB3c2phVUNhdkVsTlpRWk92VU1YMEV4RkhYT0U2c2NSaG1OTmRIQzdZandkRjVFNUhEOEU3SHZ4NGoxUDk4RTJod3hGWERaVDlpZEVRYUFFTzhCdkV2QUVxSTBfUnpaOEdsY3ZtYzhyTlJLOEkwSkMzZll6YmZZT2lrcE1GVm1R?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 11:45:00 GMT",
+    "collected": "2026-12-16T12:07:04.311683+00:00"
+  },
+  {
+    "title": "IrishForm38.5BIRISHRESIDENTIALPROPERTIESREITPLC – Company Announcement - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkpWalVsUGo2bzlJRF94emQ0YWxsSXZzV2pqTVFFVV9vQ2ZyVEpkX3NoMWdvSHlPR3R2NlRQa21aandsRkpTZDJ0ZzNYT1VoZ3ZHaS1hdkl1ckFpNEZEZWhhQzlveV9jTWxYWjZIMjdQeGlFM3FlZ0I2RWtwRkJBMFRxNU03aTRWYW44Q1V4ZzJWYm13?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 10:58:18 GMT",
+    "collected": "2026-12-16T12:07:04.311686+00:00"
+  },
+  {
+    "title": "Net Asset Value(s) – Company Announcement - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnRFdWlDQ2hnclBwWF9KaEhrRFRSVVFRaXRQXzNyd1dEbmlpWkV4aXRvR0R2d3pyOWVWYmZUQUxENDNXZnlGeGR4d1I2U3JydFFtV2JMTkFXRVVnS3FZMDg5Umc0RmVJUzN6VUluNmUtWEFkNjZ4UUpqZzFCYTFRQVJLZ1lib1pvS0o2NUt4cUN4R3VT?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 11:34:37 GMT",
+    "collected": "2026-12-16T12:07:04.311690+00:00"
+  },
+  {
+    "title": "Silvia, Inc. Releases Proprietary AI Model That Is About 3x Faster, More Accurate, and Up to 92% Cheaper, Removing the Paywall and Making Silvia Free for Everyone – Company Announcement - FT.com - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc19GV0RXQVJUOV9FdVhhdVJNeTRRV0ZKbmhha2VweUx2enEwNWd6RDlxd2pQT2RlaW9kUDBqTTZHU1lzOGJRd011aXRCUFpkV3Vlazl1S2RoenlQNGlVMUNNNjZWYW52RjZldURNMmlxMVR2RDNybVd4YU1meU9nQnJLRlFRc0UyT0JVMVpVRWVwLWZDZEpIdHp4alEyNHBfcjNBWkRB?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+    "collected": "2026-12-16T12:07:04.311698+00:00"
+  },
+  {
+    "title": "Better and B Singh Capital Sign Agreement for Sale of Birmingham Bank; PRA Approval Process Underway - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSWREN3NFSFB1NWZkNXBqWDU3MlpoLTBiX3QxRHE0WXZYREl5c3ZJVGxCdmdXN3JiSmhhaWNObFhMVjU2akptSzdqbC1ldFZseFA2UVdWOWJ1bWRENnpjTEFacGZacG1qeklUb3h5SGRkU25JN0N2SzNYQ2RsbDM5RkdMVnhXNHdJS0hlNUpxWTBRcnpZYzFHWFZ0eW1sRjB4SXV5Rm5R?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+    "collected": "2026-12-16T12:07:04.311701+00:00"
+  },
+  {
+    "title": "Lamor and MindChip join forces to shape the future of autonomous emergency response – Company Announcement - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWElSRWxWWU9hTGJEc29Hc0FWWmxLVzFRMWdKYU1IR0doRzVNWHZJUWw0Q05OYW15cFI3cnBZSzc4UjNkUkc5cUZJb05YdElfQ1NLNzExQmxHX28xVjJ6YlJQeEdLSndJLWFtUDhDVjV6OHFOd2FMSG9odTUxVDFiODBFbjFTa21IRWY5ek90Z3VUbW9GVXZxeXR5MTJKSHRsencxOWpXaEpBeWJQNDUxZk1zREtwbXB1YVZN?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 11:15:00 GMT",
+    "collected": "2026-12-16T12:07:04.311705+00:00"
+  },
+  {
+    "title": "METALLA PROVIDES PORTFOLIO UPDATES: FIRST MINERAL RESERVES AT GOSSELIN, CONSTRUCTION START AT COPPER WORLD AND LONGVIEW GO-PUBLIC TRANSACTION AT RED HILL – Company Announcement - FT.com - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTnNDeDdubkJBZzVMQ1pjZDYyckU2d1dWVWxSbDBsWmktdUNsSGFGWWZqZkRNMnlXWm9HYk5FM2VDM1NsaU5zTDZFVTRkSWhLUnVyWEZMeXNsT1NrNHFVS3BKekUzUWZZa2pSN3ZMbDBpenYzUVVUM0pkLUdyd3RvSEFlcmhsWUIyaTFzRWlZc0pmWXkwZGlVVA?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+    "collected": "2026-12-16T12:07:04.311713+00:00"
+  },
+  {
+    "title": "Form 8.5 (EPT/NON-RI) -PROLOGIS INC – Company Announcement - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZWFRS0hqNFdZeWJVMVdDeHV0XzU2cmhhVkhxX0FGMTlEVXVMUmhEZXRBOUJsS0FGZzRhZkhfbDA1ZzkwV08xQ2JORlNqbGlveGhvbEswWWxERkFFdDFTeTRDVWs0X0Y4X01PejBHN0dqTmF6NEVCS2xrcnJxRVpDVERTWGVJeF9fOS1iZVhVQUVwSllG?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 11:36:52 GMT",
+    "collected": "2026-12-16T12:07:04.311718+00:00"
+  },
+  {
+    "title": "Artemis UK Future Leaders Plc - Net Asset Value(s) – Company Announcement - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPakRuQklyTGtHZDNvNjNtcndJMVlWWU5xSzVPR3dSeldvNmM4MGRCbzB3U0dwb1htbm4zTDVlMWY5UkJNS0NuTjJIU1A5QUh2bjA2TEh6by12RjJxNkFrV2ZiMlhlNkVQaTg5ZUMtWGVPR2xSb2Y1SEhtUnBKcFJpcUtuWWdyRElDQWpMSmtmZTEwdllf?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 11:26:00 GMT",
+    "collected": "2026-12-16T12:07:04.311727+00:00"
+  },
+  {
+    "title": "METALLA PROVIDES PORTFOLIO UPDATES: FIRST MINERAL RESERVES AT GOSSELIN, CONSTRUCTION START AT COPPER WORLD AND LONGVIEW GO-PUBLIC TRANSACTION AT RED HILL – Company Announcement - FT.com - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeG15ZjU1ck5BRUNGQmNha0xndm50eDFOUTFRQTNmSW1zcU9OVVRvR01KdkJMMHBCYVpkbzdOZExNNHlYSjdaT05fc2xoREhUSTBaZkJGblBBYktOZ1lUNGFPdERmUGVGSzdHNVhfdXRXMlVJTG1fZjBFZHRwZHhsdEp4cWEtVU9hekw1QzNKV1VRckYxanc?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+    "collected": "2026-12-16T12:07:04.311732+00:00"
+  },
+  {
+    "title": "Trane Technologies Appoints Ken Bowles, EVP and CFO of Smurfit Westrock, and Patrick Kennedy, former Governor of Bank of Ireland, to Board of Directors – Company Announcement - FT.com - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS25yV0NUZTJBQXNkb2tkU3dYX2lBREtsSW5wMTBZRmZaaDNjUUVlVV9nOGRCNjg2SzlpSThRQ2tRTEZXY3BxSDZOU1JOQmxKVE92WWw0TUZBODJVdkZleDNLX2F2S0hfSDVXSG9zdC00VFB0TGhyUlFNdTJ6dzJyUWlGRmpMd0txS2tTdTcydS1FYzZkYVNkVnpoSHZEdEZrblJFV2JR?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 11:31:00 GMT",
+    "collected": "2026-12-16T12:07:04.311736+00:00"
+  },
+  {
+    "title": "QuantumCT Enters into $15M Purchase Agreement for a D-Wave Gate-Model Quantum Computer - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM2o5bkg2TmI0SlhUc1kySmh1YjJHVkJ3WTV2X0hwZnExdGF4WXlTUzN0VjRCWVFOQm1YS0toaHJPeVBaclVEaGdOWWMzRkFrRlJxSzNRNVh0TGlDRFdNY0oxekk4aGhBM094cmhnMmM3NkdLa2ZQRVBUSFVWSy16bl9YWlV0a3k3bVd5emYya3NLWFlDb3BEQkxTOWpGSVdnU09vZzJR?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+    "collected": "2026-12-16T12:07:04.311739+00:00"
+  },
+  {
+    "title": "Redwood Trust, Inc. Announces the Waiver of Conditions to and Extension of Its Exchange Offer - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTGZJSVpfTXRKempkN0VTdGxOMXZZSmxNVS1wVUM2MXVkT3hXU245c2I5ZWNOZVJGV0o2RmpGNGY5ekpoejVTWlhtUVdld1Q3NVhOOTUySHM2SHpaVnpNOTVhdDdMR29tSElRbkNOcDdYb3V4U2s2QjZPZmhzUVAzbDJ2alVOWGJpRFZGcWdoRWxIOGk2Mm1NQU5ZQ2JtRjg4ZXBBVzJn?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 11:30:00 GMT",
+    "collected": "2026-12-16T12:07:04.311747+00:00"
+  },
+  {
+    "title": "Form 38.5A – Irish Residential Prop REIT PLC – Company Announcement - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNEF6S3QyYm9mRV9nc0ZIdTYzYUs5WlJOUHQ1aWJYRTJIdTB2eU9BeTVuUTlrc1NQb2t5R1NoOWlSRGtXVHBYM3kwVXh6bk1hSVlMY2JhU0kzbzY2Z1JRTnFBLWZWc2gyZ3BBcjh6MEREcnB4S1dlTFotQ3g0eDM5MF9BMjhQTWNhMDNsUzNyN01QM3V2?oc=5",
+    "source": "\"site:ft.com companies\" - Google News",
+    "published": "Wed, 16 Dec 2026 10:56:27 GMT",
+    "collected": "2026-12-16T12:07:04.311750+00:00"
+  },
+  {
+    "title": "AI enters the interview room as McKinsey ditches rehearsed graduate answers - City AM",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmdFMFBCc1dReUc2ZHBuR0lHcmoyWndLOWVid2lab0UtVHdPc3Y0Mk96MHpXSW5XVG9EQW9BMEtqbV9EcE1FdlNTaVoyZkJ1UVZ6emNCdWViZDkwN1BRNzY3MFg4R0ZXRUhmcmRSM2IxQmJDV2ZkVjVROVdkVWJmS2xOMTJoRXluYUtBVjRGVDdjdEprN3VpMm45TTJtRDhQ?oc=5",
+    "source": "\"site:cityam.com\" - Google News",
+    "published": "Tue, 15 Dec 2026 16:45:29 GMT",
+    "collected": "2026-12-16T12:07:05.816123+00:00"
+  },
+  {
+    "title": "Tories close in on Labour as ‘Burnham bounce’ fades - City AM",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GUG00bG8tMWZjeVdwSE1OV0N3dUxsQmgyempnYTFjSGxMRVk1dkl6Zk5FV2l3SUJ3SUtINzBKWlMxYUJNOFpBelg2blByMWNTV2hQWGtSbk9JT1ZseFJxMUh6bVBOLXU0YWgxMGV4RWl2YjVHMEN6U0NBU3YwUQ?oc=5",
+    "source": "\"site:cityam.com\" - Google News",
+    "published": "Tue, 08 Dec 2026 03:00:00 GMT",
+    "collected": "2026-12-16T12:07:05.816148+00:00"
+  },
+  {
+    "title": "The Hollywood playboy who became an unlikely billionaire - The Telegraph",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQjd4dmM0cy1NX2tJV2xabTZlenNwNFR5NzZKazNZMmE0VFdISjI5R3JWR3R2bHlBN2RlUzg4MG1XeXN6d1A3RWxZNFN6QjhGb1Z1WUJ6eDI0dmpCaWhmXy1HSkp3TzJka3NxZ2NuN2FmWHpINnl5SnIwcTZzTGxLTGdhbjFySE5oSEY4?oc=5",
+    "source": "\"site:telegraph.co.uk business\" - Google News",
+    "published": "Wed, 16 Dec 2026 10:00:00 GMT",
+    "collected": "2026-12-16T12:07:06.704219+00:00"
+  },
+  {
+    "title": "Britain will not play major role in AI regulation, says US - The Telegraph",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkNZdVA4UHBycXNyME9ZM0VIeDFCSXgxa2JoZG4zMWR5NHlLeVlBVUVuY3ZEWWlIcDVJdlpxX1psUkNCS1A4RzN2Z0ZyeThPcHEzbEVpUE1iSEtYb0FPR0tjWjBuOUpOVk1WNXAzQkNTVUF4d3pvX2RGU3lzX2VDT2NZb3lUcUNRZE91aHV6dDNzcm9zOFZFUXM2UVh3d1d0czJPOTByU0Q?oc=5",
+    "source": "\"site:telegraph.co.uk business\" - Google News",
+    "published": "Tue, 15 Dec 2026 21:30:00 GMT",
+    "collected": "2026-12-16T12:07:06.704242+00:00"
+  },
+  {
+    "title": "Burnham: AI bank attack could cut off access to savings - The Telegraph",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDB4Xzd4bHhhVDNiQ2t5TndOYTMwQmx4U25tb0N0ZDE0RzdnbDMxcUdyeFhCNDduVGUwcC1vdFdBaTN0Y2V6dUlPU0ptUzJlTVUtN0VXcGNSRzZBRUxOQ25GUkRHUHBxX2pneG5iZ2VtLUF3TzRNRjBxUWZkaE4zTE9HVlY1eWVOS2xRZERoZGVDd3JXejNnam5OcUpjZEFYQThR?oc=5",
+    "source": "\"site:telegraph.co.uk business\" - Google News",
+    "published": "Wed, 16 Dec 2026 06:00:00 GMT",
+    "collected": "2026-12-16T12:07:06.704251+00:00"
+  },
+  {
+    "title": "Richard Deakin: Doorman who celebrated after killing man with single punch jailed - The Independent",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbkI5aDNmdFIyUmxMUHJDSFBfVjVGdzBuc2xJVk0zM3U2RHhyWktiWEEybHUyRm9wUnVTQVVVOU12a21EOWxraFRjM29CMUpIWkQyUzhIVVVmTUNJWWZRUjF0ZU1QcFZLdG9UcG8yRDBwRFFqWjVJT3M3clNIVmFTaWVDeDNITWt2eTRjajRsaVBteDJ2RXY1ckFJOEZ6T3BiaGpB?oc=5",
+    "source": "\"site:independent.co.uk business\" - Google News",
+    "published": "Tue, 15 Dec 2026 16:46:00 GMT",
+    "collected": "2026-12-16T12:07:07.705565+00:00"
+  },
+  {
+    "title": "Fine, use weight-loss jabs – but please don’t lie to us about it - The Independent",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcDdRQmNqNVN1dGRNbE9fLWQtNlowQm1uRzR6dGw5LW0zZHVOdXgxSUpwYVRaYW9XaUZNbGVFZFJOS1llbjQtdF81cFRrMEduRE5QcEpyLWVseEZjSmRPcnVDWjdkOWhmM2hNRE5ETmNVY1ZsSTZCb1J0ZnNyR2Z5TFBTNzBXbGVrYVJqbTZfVlY3aXFx?oc=5",
+    "source": "\"site:independent.co.uk business\" - Google News",
+    "published": "Fri, 11 Dec 2026 05:50:00 GMT",
+    "collected": "2026-12-16T12:07:07.705582+00:00"
+  },
+  {
+    "title": "Ukrainian soldier rescued by drone from behind enemy lines after five years in hiding - The Independent",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmNmNUVyWTUtZ0lhUzJvbVIxRGZmWEdkdGpPMGJGdXRlbEVsQm9QcDZaYlowaGVMYzRCdGFXSkJmWVRvOWZGT200ekdVOFBQZzY3RDlNLTBZbkcyQXF5OXl2TXlVeVo3Q05JN1NzNm0yalpDY1dsbUc1ODVxYl8weXpEVFFvX0dmWnBwYjNHZw?oc=5",
+    "source": "\"site:independent.co.uk business\" - Google News",
+    "published": "Mon, 14 Dec 2026 11:20:00 GMT",
+    "collected": "2026-12-16T12:07:07.705622+00:00"
+  },
+  {
+    "title": "Poll reveals what Britons are doing to make ends meet - Sky News",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMWpzdUc5OEdQdl90NmctQU9GR3lUbUlpeE1odWh2eHQ3UDhEdXdrQ25nQWNERlMxdE01YmRYWXFqZ2dfSTRjZnBUbjluSjFCSnYwd2FoZWc1SU40eHFmWXRMMGxsUVNySUpyUVRPcFR0QzRYY1VfUEZvTE9Db2k0TFJvTTYxLVRMUkxXZTRpamJ3MjI3dUx2LWdsM3d1ME9iT19OT1FHb3d5NlU?oc=5",
+    "source": "\"site:news.sky.com business\" - Google News",
+    "published": "Tue, 15 Dec 2026 20:32:30 GMT",
+    "collected": "2026-12-16T12:07:08.172956+00:00"
+  },
+  {
+    "title": "More than 60 people killed in China earthquake - Sky News",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcjZEYjZDRVh6UEFQbGpJNVpONTBYNmFSdlhjWEFjVl84NmRFNzJyX2Ffemo4N1VDenhaME5zMnNtYmh4VF9Wa0xOU2V1Yy1kZEh5S3pNR0trakV5Mm5PSVpQTmViMGJaX19adlJkSjh6U1V3aWYxaXRVNk1HMnhhaWJTWVZYaU9HMXJBc3JFSDFNUTFMWEdhbFUyN29wVlk?oc=5",
+    "source": "\"site:news.sky.com business\" - Google News",
+    "published": "Mon, 14 Dec 2026 07:19:55 GMT",
+    "collected": "2026-12-16T12:07:08.172981+00:00"
+  },
+  {
+    "title": "FTSE 100 shares to watch in 2027: Rolls-Royce, AstraZeneca, Lloyds Bank, Aviva - Invezz",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORmVWZ0hFZ1A5enZJN2J4bHdBSll2RENfWTRjT2ZhV0FLb2NiVG1BVnowWHBwcGFWcHBXdElxbjU4SENCcjRFdnF1cGxLdlpfZnFmeC1NWVltZFd1bWVQYjNJS0haQUgxT0NPV1pCV2JzUHBMRHNwQUt2WFJnOXljbHJERTVvNkNQR0RkWERGejMzQ1ZkT2dVSjYxRXBsQWtrTEl3eGpqbzZ2b0ZPOXFlUU1scw?oc=5",
+    "source": "\"AstraZeneca\" - Google News",
+    "published": "Wed, 16 Dec 2026 08:17:30 GMT",
+    "collected": "2026-12-16T12:07:10.421490+00:00"
+  },
+  {
+    "title": "AstraZeneca PLC : Barclays maintains a Buy rating - www.marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdHk3RDZMckp6U2ZnMFVJQXM5TFVNWDlrWlFXWTNpSVZON0oyX2FQdm13R3RfTW03VFBRdklpQkc1RG9mVFI2SlhYeURrWmdBU1hSMHN0Q2F4ZUtFME1mNUwzLUJjdVhSdWFsZ3JaNkFDdm5OYlVUZkdMVUxjSkRnZ1hocGZHbEdZYWpwNUpjdGFmNkxTcXFBbVkyU2g4QWdSX0ZWS2o3dmgxQ281SzFLYjNWRFE0dWh2YjJwcHN5WHpiZnJ5VFZMSTIxZlhLbVJTZFJnWjJYaDVHOHBSVTJqbzhRRnhhdXV0a1oweV80eklVUk1XUmx4TjU3Um5yMGtYVkdtWDNzU3ZZZDF0TjVLVFZpWUZudw?oc=5",
+    "source": "\"AstraZeneca\" - Google News",
+    "published": "Wed, 16 Dec 2026 11:34:26 GMT",
+    "collected": "2026-12-16T12:07:10.421517+00:00"
+  },
+  {
+    "title": "AstraZeneca's major deals over the past two decades - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSUtBSkl0c1JmSVRGRmhlVmtLbmZhRUU1aXhoeTVtWnFfZUNsWkhyQUs4bFlSTVZKajkxNXpvM1hIQ2dsR21MTmRlSXpZOTN5S09TS0I4QndHempYSWhWYmg5NVU4Mlhueko3Vjl4LWw4QlBYNHR3UzZjbDNhVVFjS0ljY1d4cktKWlRDeHpPSlJoaUxWcjJ6QUtUaGpEQWp1?oc=5",
+    "source": "\"AstraZeneca\" - Google News",
+    "published": "Tue, 15 Dec 2026 09:15:14 GMT",
+    "collected": "2026-12-16T12:07:10.421534+00:00"
+  },
+  {
+    "title": "AstraZeneca strikes US$11b deal for rare-obesity drugmaker Rhythm - Jamaica Gleaner",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3RtME9RdjFmSEY1Z2RnTm1Bc0JYbEdJclZjSjUzQmFkaEIxRVZVaktlUE9SVmx0U2JvdlI0YnlBX0MwaWFyTk96TnVLV29nUWRudzBCV2xsaFBUaXNVS1dDakJ6QW9TRlZadU9HZlJUNVVBSWI4bE1Ydi16WlFOUFozdXN4Qk5HUmZLTXNrM3p1M1daTzBwNDNUUDJGS1JRS0Z5Tjk3MERlRTNRcU9lYnl3dw?oc=5",
+    "source": "\"AstraZeneca\" - Google News",
+    "published": "Wed, 16 Dec 2026 10:21:02 GMT",
+    "collected": "2026-12-16T12:07:10.421540+00:00"
+  },
+  {
+    "title": "AstraZeneca to Buy Obesity Drugmaker Rhythm Pharmaceuticals for Up to $11.2bn - BBN Times",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVktmR2c1QWRjcTQyWHZiOEpSYm45WE5YUWZyNF9CS0NiQ242RWxBZVhQMkZITDYxbEdBWkl5RWRPcjJSWTJRS210WjJsb1dSZlIxUkJ6aHM1Zk9DLXlZY1VCWTFtX2VETEdmaDVxQWdFNU5ReXppbDNwc1ZZM2praDloaXdDc3dhdENkVlhTbXNOSllZTGNaUkt5Ylp5a0x1cFp6Skc0LWFwdnRweFE?oc=5",
+    "source": "\"AstraZeneca\" - Google News",
+    "published": "Tue, 15 Dec 2026 17:22:18 GMT",
+    "collected": "2026-12-16T12:07:10.421556+00:00"
+  },
+  {
+    "title": "BP Strategy and Outlook Update 2026: growing value per share - BP global",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qYldoVWJWai1HRGlFWXJKTGc1QzNNUVZWMHVtNk9RS1dPU05sX1l2VFZUaGozbWZubFNsVkVOd1JjNFc3S2pJcTk2T0JKcUtVWHNkOTVhRDlvSVIwUlltdDR2MXdQRXZFWlpxRXdiWVA?oc=5",
+    "source": "\"BP plc\" - Google News",
+    "published": "Tue, 15 Dec 2026 12:13:03 GMT",
+    "collected": "2026-12-16T12:07:11.185940+00:00"
+  },
+  {
+    "title": "BP plays down US relocation as North Sea exit fuels Wall Street speculation - Yahoo Finance UK",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWNjdVMzaFk4SnR6TkhWR1oxWEVZdENrVXl4YlBQbkZINUZzWDg2aHpaZzMxMWp2NFdqNGFvT0hUMF8tNG9WdWZ3RzNDLXRMNE5CbEdGQ2lTbjZLZkN0UXZiR1dDb0NVTE5LYUEwR2NjLTJ4V3lfd0RuR2IzQW9ZVmxR?oc=5",
+    "source": "\"BP plc\" - Google News",
+    "published": "Tue, 15 Dec 2026 23:26:00 GMT",
+    "collected": "2026-12-16T12:07:11.185958+00:00"
+  },
+  {
+    "title": "BP plc : Jefferies gives a Neutral rating - www.marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2ZxU2RReFFPRGdZcHRRZ0pHZWF5QkZMblJ2cUhLNldnV3ZyNWZ4bjVmcGV4ejVVckxkUTlkOXpkVmVaTjhERzNlSGlpN2ZUbHZuR0lfb2JxVDFzOXZBeEUxcm96QUlZcTd0ckR5ODlhb0RjSHllM2FudzdjdWJfSXRWamxkUm9jWUptUWl3M285c2JVVWo4?oc=5",
+    "source": "\"BP plc\" - Google News",
+    "published": "Wed, 16 Dec 2026 10:03:28 GMT",
+    "collected": "2026-12-16T12:07:11.185966+00:00"
+  },
+  {
+    "title": "BP's CEO says the group's business in Abu Dhabi is back to normal - marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOE5WQ2Iwc1pxNU1YNVcxVnYwdEhKN3duMXlkYVlZMUpTNWdEaXpJSTVWME5ZTlVsMzBGUmFmQVg3d29HVkFmbTBlXzV5WmFUOXNWR2V1Tm5hLVl2OXBGa3ZxVWdGX2lIV2hzZUZabHRsTTlwNXh1WW9nMEwyVGZUSk5LOFZweWdWMW5yaS1TLURSeTUxZnJZcmFES0dUUWlORDBUZDcycXNCSGpWVm0zbE52b0tEa0tDdUE?oc=5",
+    "source": "\"BP plc\" - Google News",
+    "published": "Tue, 15 Dec 2026 18:03:03 GMT",
+    "collected": "2026-12-16T12:07:11.185993+00:00"
+  },
+  {
+    "title": "BP plc : RBC remains its Buy rating - www.marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOGFGWmZnUmxadEVwdS1HMmNseHFCZXJmVnlqcFVCQWpValZNOXdJMk42UEZ3WlhDRXl1VXJ0RmQ5NnNtVWRpbzFLaUxnVTB3ZkxyV2NfZWNmUGdjWTBLMVNxM0ZsamRYYWJHNnpsY0Y1X0dXVEVPVDlqR1c2aUtaV1FfUDZRaDE5OUFGWHI0dkF3TGJWN2RQWUxmMFZqN3p0LU1QY185VkVlS3MtR3hWUjdLUVk2Z1JsUlpzNFI1LWx4c2hwOHI4eGhyTmFsMlMyaVNzV0FZaFBqM3hNYW9zOW5YN1I1QlhYVzhRUGxITld4a1Z1bzk4?oc=5",
+    "source": "\"BP plc\" - Google News",
+    "published": "Tue, 15 Dec 2026 14:25:30 GMT",
+    "collected": "2026-12-16T12:07:11.186005+00:00"
+  },
+  {
+    "title": "BP earmarks $6bn for outstanding Deepwater Horizon claims - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcy03NVU0eE5od3VkbjEyLS1DNnJYYThhdWhRZ3Q3eVpoUmRLN1U3bldqYU1udUdVZGhGQzR6Y1pPeGJrM3pEdGJmcGFNUlp2eFJOQnRlY1pLak9NbWNIblZQY25kZGV0ckpWN0FkdFdvUThCVl84RTV0djZQQUZRZjVIaGM?oc=5",
+    "source": "\"BP plc\" - Google News",
+    "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+    "collected": "2026-12-16T12:07:11.186023+00:00"
+  },
+  {
+    "title": "Tesco plans grocery deliveries by drone - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wMXE1OThmLXJyMllkUU9YODdRaFlVdkp0Y1J4Y2ZHazVfNmFLb1JRcDJxOWVtdEhrTE81UjJxVExobDRTaTUwTUtSZ0VUamdDVmtKSjU2THoxRlU?oc=5",
+    "source": "\"Google UK\" - Google News",
+    "published": "Wed, 16 Dec 2026 07:44:32 GMT",
+    "collected": "2026-12-16T12:07:11.880031+00:00"
+  },
+  {
+    "title": "How growing UK midsize businesses are building in the AI era - Google Cloud",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalM5THZkcC1ad29fMHZpcXU3M3NFVzMzbEJZLVZVaEhLb1lMQXFLS1pjSVRYSlA0SUhtRXJYZHNPV3k3VXI5dUV1UDFuQ3o1bnNaUjg3TW54bFhXenIxODA5ZDVIZDk1bTlfQjUtUlpEcW90cktDQzZYYjZpSFlLUXRjbmZNNG5fc05meXhzQQ?oc=5",
+    "source": "\"Google UK\" - Google News",
+    "published": "Wed, 17 Jun 2026 07:00:00 GMT",
+    "collected": "2026-12-16T12:07:11.880086+00:00"
+  },
+  {
+    "title": "Google to pay Reach for using content in AI overviews - HoldtheFrontPage",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHdYSldXZXZlN1FXUXdhT2FPWkUxTTVCdHZsaTVMS1VlbFRoQkY3NG9iSlpYUUV5QlQ2UEFMZFN1MjA4N0dXT25wRVRNRWcyZHYyRGFuWTlUcHozT25HaEgwckFTdGt5VTdmckVJVWVFdXVkaWZIRkREVHBnbTZsVzNHV1JuczJaM2tzWi1tQ2x5cUU?oc=5",
+    "source": "\"Google UK\" - Google News",
+    "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+    "collected": "2026-12-16T12:07:11.880102+00:00"
+  },
+  {
+    "title": "The UK Just Said No to Google's AI News Grab. Who's Next? - Tech Policy Press",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSGtZS3lIeHR1TEJjbEdqVjhyV1RnOWRyRVZNMy05OXhLdW9RYjNhSHVLNmhfUmZLM253bkFkUVpTR2djbXZ3eEgxLWtZVHg3U1NrVUVWeVV6N3dSVHhYT0tFSk01ZnFfWi1RSDJXR3BHT3owOXA3OEdiYnFHRWdaMGZiaHZ5Y0x4SVY4?oc=5",
+    "source": "\"Google UK\" - Google News",
+    "published": "Wed, 10 Jun 2026 07:00:00 GMT",
+    "collected": "2026-12-16T12:07:11.880110+00:00"
   }
 ]
