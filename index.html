@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veille économique UK</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    h1 { color: #17365d; }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 20px 0;
+      box-sizing: border-box;
+      font-size: 16px;
+    }
+    .article {
+      background: white;
+      padding: 18px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      border-left: 4px solid #2471a3;
+    }
+    .article a {
+      color: #17365d;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .article a:hover { text-decoration: underline; }
+    .meta {
+      color: #666;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Veille économique UK</h1>
+  <p>Articles collectés automatiquement depuis les flux RSS</p>
+  <input type="search" id="search" placeholder="Rechercher un article...">
+  <p id="count">Chargement des articles...</p>
+  <div id="articles"></div>
+
+  <script>
+    let articles = [];
+
+    function afficher() {
+      const recherche = document.getElementById("search").value.toLowerCase();
+      const resultat = articles.filter(a =>
+        (a.title || "").toLowerCase().includes(recherche) ||
+        (a.source || "").toLowerCase().includes(recherche)
+      );
+
+      document.getElementById("count").textContent =
+        resultat.length + " articles";
+
+      const zone = document.getElementById("articles");
+      zone.replaceChildren();
+
+      resultat.forEach(a => {
+        const bloc = document.createElement("div");
+        bloc.className = "article";
+
+        const lien = document.createElement("a");
+        lien.href = a.link;
+        lien.target = "_blank";
+        lien.rel = "noopener noreferrer";
+        lien.textContent = a.title;
+
+        const meta = document.createElement("div");
+        meta.className = "meta";
+        meta.textContent = (a.source || "") + " | " + (a.published || "");
+
+        bloc.append(lien, meta);
+        zone.appendChild(bloc);
+      });
+    }
+
+    fetch("articles.json")
+      .then(r => {
+        if (!r.ok) throw new Error("Fichier introuvable");
+        return r.json();
+      })
+      .then(data => {
+        articles = data.sort((a, b) =>
+          (b.collected || "").localeCompare(a.collected || "")
+        );
+        afficher();
+      })
+      .catch(() => {
+        document.getElementById("count").textContent =
+          "Impossible de charger les articles.";
+      });
+
+    document.getElementById("search").addEventListener("input", afficher);
+  </script>
+</body>
+</html>
