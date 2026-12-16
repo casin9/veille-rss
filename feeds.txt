@@ -1,1 +1,2 @@
 https://www.theguardian.com/uk/business/rss
+https://feeds.bbci.co.uk/news/business/rss.xml
