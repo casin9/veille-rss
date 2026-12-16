@@ -1,2 +1,4 @@
 https://www.theguardian.com/uk/business/rss
 https://feeds.bbci.co.uk/news/business/rss.xml
+https://feeds.skynews.com/feeds/rss/business.xml
+https://www.bankofengland.co.uk/rss/news
