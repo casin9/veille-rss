@@ -91,7 +91,7 @@
       })
       .then(data => {
         articles = data.sort((a, b) =>
-          (b.published || "").localeCompare(a.published || "")
+          (Date.parse(b.published) || 0) - (Date.parse(a.published) || 0)
         );
         afficher();
       })
